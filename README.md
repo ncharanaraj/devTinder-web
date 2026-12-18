@@ -1,6 +1,10 @@
 # DevTinder · React client
 
-Browse developer profiles, review connection requests and chat with connections. This is the frontend of a MERN project. The [Node.js API](https://github.com/ncharanaraj/devTinder-Backend) handles persistence and real-time messaging.
+[![DevTinder](https://raw.githubusercontent.com/ncharanaraj/ncharanaraj/main/DevTinder.png)](https://devtinder.website/)
+
+[Live demo](https://devtinder.website/) · Sign in to browse profiles, connect and chat.
+
+This React and Redux Toolkit client is the frontend of a MERN project. The [Node.js API](https://github.com/ncharanaraj/devTinder-Backend) handles persistence and real-time messaging.
 
 ## Run locally
 
